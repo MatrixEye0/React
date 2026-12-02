@@ -15,7 +15,7 @@ function App() {
       {post && (
         <Suspense fallback={<p>Loading.....</p>}>
           <Post />
-        </Suspense> 
+        </Suspense> // <Suspense> is a built-in React component that lets you display a fallback UI (like a spinner or skeleton loader) until its child components have finished loading
       )}
     </>
   )
